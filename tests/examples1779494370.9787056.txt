@@ -1,0 +1,5 @@
+examples\encode_as.py | ascii | 100.00% chance
+examples\example.py | utf-8 | 82.15% chance
+examples\example_cp1252.py | cp1250 | 51.88% chance
+examples\example_latin-1.py | cp1250 | 51.88% chance
+examples\example_utf-8.py | utf-8 | 82.15% chance
