@@ -37,5 +37,10 @@ pip install .
 
 ```bash
 # Run
+
+## UV (Recommended)
+uv run src\main.py --input-folder examples --output-folder tests --extensions py
+
+## Plain Python
 python src\main.py --input-folder examples --output-folder tests --extensions py
 ```
